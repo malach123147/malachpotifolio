@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Malach Obisa — Portfolio</title>
+  <meta name="description" content="Portfolio of Malach Obisa — ICT Trainer, Lecturer, Researcher" />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#06b6d4; --glass: rgba(255,255,255,0.03);
+      --maxw:1100px;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071028 0%, #071a2a 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .wrap{max-width:var(--maxw);margin:36px auto;padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:20px;overflow:hidden;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    .avatar img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+    h1{margin:0;font-size:28px}
+    .sub{color:var(--muted);margin-top:6px}
+    .toolbar{margin-left:auto;display:flex;gap:8px}
+    button{background:var(--glass);border:1px solid rgba(255,255,255,0.04);padding:10px 14px;border-radius:10px;color:inherit;cursor:pointer}
+
+    main{display:grid;grid-template-columns:320px 1fr;gap:22px;margin-top:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+    .left .section{margin-bottom:16px}
+    .left h3{margin:6px 0 12px 0}
+    .skill{display:flex;justify-content:space-between;gap:10px;margin-bottom:10px}
+    .bar{height:10px;background:rgba(255,255,255,0.06);border-radius:8px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7c3aed)}
+
+    .content h2{margin-top:0}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .pill{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px}
+    .timeline{border-left:2px solid rgba(255,255,255,0.04);padding-left:14px}
+    .event{margin-bottom:18px}
+    .event strong{display:block}
+
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* responsive */
+    @media (max-width:880px){main{grid-template-columns:1fr;}.avatar{width:88px;height:88px;border-radius:12px}}
+  </style>
+</head>
+<body>
+
+  <div class="wrap" id="siteContent">
+    <header>
+      <div class="avatar"><img src="profile.jpg" alt="Malach Obisa" /></div>
+      <div>
+        <h1 id="name">Amonga Malach Obisa</h1>
+        <div class="sub">ICT Trainer • Part-time Lecturer • Researcher • Web & Mobile Dev</div>
+        <p style="margin-top:8px;color:var(--muted);max-width:600px">I am a passionate ICT professional with hands-on experience in computer science, teaching, and research. My interests span across Artificial Intelligence, web and mobile development, networking, and computer vision. I enjoy imparting knowledge, developing innovative projects, and contributing to research in emerging technologies.</p>
+      </div>
+      <div class="toolbar">
+        <a href="#contact"><button>Contact</button></a>
+        <a href="#publications"><button>Publications</button></a>
+        <a href="#cv" download><button>Download CV</button></a>
+      </div>
+    </header>
+
+    <main>
+      <aside class="left">
+        <div class="card section">
+          <h3>About</h3>
+          <p class="muted">Ambitious Computer Scientist with experience in ICT training, programming, web & mobile development, networking, and research in AI.</p>
+          <div style="margin-top:12px">
+            <div class="row">
+              <div class="pill">Chuka, Kenya</div>
+              <div class="pill">malachobisa@gmail.com</div>
+              <div class="pill">+254 707 998892</div>
+            </div>
+            <div style="margin-top:10px"><a href="https://www.linkedin.com/in/malach-obisa-amonga-b132a7271/" target="_blank">LinkedIn profile</a></div>
+          </div>
+        </div>
+
+        <div class="card section">
+          <h3>Skills</h3>
+          <div class="skill"><span>Python / PyTorch</span><span>98%</span></div>
+          <div class="bar" aria-hidden><i style="width:98%"></i></div>
+          <div class="skill"><span>Web Development (HTML/CSS/JS)</span><span>90%</span></div>
+          <div class="bar" aria-hidden><i style="width:90%"></i></div>
+          <div class="skill"><span>Detectron2 / CV</span><span>88%</span></div>
+          <div class="bar" aria-hidden><i style="width:88%"></i></div>
+          <div class="skill"><span>Networking & CCNA</span><span>80%</span></div>
+          <div class="bar" aria-hidden><i style="width:80%"></i></div>
+        </div>
+
+        <div class="card section">
+          <h3>Interests</h3>
+          <div class="muted">Teaching · Research · Programming · Networking · Graphics</div>
+        </div>
+
+      </aside>
+
+      <section class="content">
+        <div class="card">
+          <h2 id="headline">Selected Work & Experience</h2>
+          <p class="muted">Below is a short summary of roles, projects and publications.</p>
+
+          <h3 style="margin-top:18px">Experience</h3>
+          <div class="timeline">
+            <div class="event">
+              <strong>ICT Trainer — Chuka Technical & Vocational College</strong>
+              <span class="muted">September 2023 — September 2025</span>
+              <div class="muted">Taught web design, Visual Basic, internet-based programming and CBET modules for diploma and Level 6 students.</div>
+            </div>
+
+            <div class="event">
+              <strong>Part-time Lecturer — Chuka University (Main & Embu)</strong>
+              <span class="muted">October 2022 — Present</span>
+              <div class="muted">Teaching, setting and marking exams for diploma and certificate students in Computer Science and ICT modules.</div>
+            </div>
+
+            <div class="event">
+              <strong>Computer Technician — Josachi Tech Hub Computers</strong>
+              <span class="muted">2022 — 2023</span>
+              <div class="muted">General computer maintenance, assisted in building the company website, and performed network troubleshooting.</div>
+            </div>
+
+            <div class="event">
+              <strong>Computer Studies Teacher — S.C.M.N High School</strong>
+              <span class="muted">Jan 2018 — Aug 2018</span>
+              <div class="muted">Taught Forms 1 & 2; assisted form 4 students with KNEC project work.</div>
+            </div>
+          </div>
+
+          <h3 style="margin-top:18px">Education</h3>
+          <div class="row">
+            <div class="card" style="flex:1;padding:12px">
+              <strong>Chuka University</strong>
+              <div class="muted">MSc Computer Science — (Oct 2022 — Present)</div>
+            </div>
+            <div class="card" style="flex:1;padding:12px">
+              <strong>Chuka University</strong>
+              <div class="muted">BSc Applied Computer Science — Second Class (Upper)</div>
+            </div>
+          </div>
+
+          <h3 style="margin-top:18px">Research & Publications</h3>
+          <ul>
+            <li class="muted">"Evaluation of Deep Learning Architectures for Wildlife Object Detection" — Conference/Journal (see ResearchGate)</li>
+            <li class="muted">Book chapter: "Artificial Intelligence, Machine Learning, and Deep Learning in IoT" (Springer)</li>
+          </ul>
+
+          <h3 id="publications" style="margin-top:18px">Publications & Projects (links)</h3>
+          <div class="muted">(Add links to ResearchGate / DOI / GitHub here.)</div>
+
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Referees</h3>
+          <div class="row">
+            <div style="flex:1">
+              <strong>Dr. Benard Ong'era Osero</strong>
+              <div class="muted">Lecturer — Chuka University<br/>Phone: 0724850225</div>
+            </div>
+            <div style="flex:1">
+              <strong>Prof. David Gitonga Mwathi</strong>
+              <div class="muted">COD Computer Science — Chuka University<br/>Phone: 0722395597</div>
+            </div>
+            <div style="flex:1">
+              <strong>Dr. Edna Chebet Too</strong>
+              <div class="muted">Masters Supervisor — Chuka University<br/>Phone: 0722174058</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="contact" style="margin-top:14px">
+          <h3>Contact</h3>
+          <p class="muted">Email: <a href="mailto:malachobisa@gmail.com">malachobisa@gmail.com</a></p>
+          <p class="muted">Phone: +254 707 998892</p>
+          <form onsubmit="return false" style="margin-top:10px">
+            <input id="messageName" type="text" placeholder="Your name" style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit" />
+            <input id="messageEmail" type="text" placeholder="Your email" style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit" />
+            <textarea id="messageText" placeholder="Message" style="width:100%;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.04);color:inherit;height:100px"></textarea>
+            <div style="text-align:right;margin-top:8px"><button id="sendBtn">Send message</button></div>
+          </form>
+          <div id="msgStatus" class="muted" style="margin-top:8px"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Contact form behaviour (client-side only)
+    document.getElementById('sendBtn').addEventListener('click', ()=>{
+      const name = document.getElementById('messageName').value.trim();
+      const email = document.getElementById('messageEmail').value.trim();
+      const text = document.getElementById('messageText').value.trim();
+      const status = document.getElementById('msgStatus');
+      if(!name || !email || !text){ status.textContent = 'Please fill all fields to send a message.'; return; }
+      status.textContent = 'Message prepared in your browser — to receive messages, connect the form to an email provider (see README).';
+    });
+  </script>
+
+</body>
+</html>
